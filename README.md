@@ -1,8 +1,6 @@
 # 📊 Vendor Performance Analysis
 
-### An End-to-End Data Analytics Project Using Python, SQL, SQLite & Exploratory Data Analysis
 
-_Analyzing vendor efficency and profitability to suprt strategic purchasing and inventory decisions using SQL, Python.
 ---
 
 ## 📌 Project Overview
@@ -177,7 +175,7 @@ Vendor-Performance-Analysis/
 │
 ├── images/
 │   ├── EDA charts
-│   └── Vendor_Performance_Report 
+│   └── Dashboard screenshots (future)
 │
 ├── logs/
 │
@@ -195,7 +193,10 @@ Vendor-Performance-Analysis/
 │
 └── README.md
 ```
-----
+
+*The structure above describes the main project files. Optional files and the report folder can be added as the repository is finalized.*
+
+---
 
 ## 🔄 Project Workflow
 
@@ -313,23 +314,6 @@ A detailed project report is included with the analysis, dataset descriptions, E
 
 ---
 
-## 📊 Image Of Chart Dashboard
-
-
-Image shows:
-
-- Total Purchase Value
-- Total Sales Value
-- Gross Profit
-- Profit Margin
-- Top 10 Vendors
-- Top 10 Brands
-- Vendor Purchase Contribution
-- Inventory Performance
-- Profit Margin Analysis
-! [Complete EDA charts](images/Vendor_Performance_EDA_All_Charts_One_Frame.png)
-
-
 
 ---
 
@@ -387,19 +371,6 @@ Open the EDA notebook:
 jupyter notebook EDA.ipynb
 ```
 
----
-
-## 🚀 Future Improvements
-
-- Complete an interactive Power BI dashboard.
-- Add additional vendor performance KPIs.
-- Improve inventory and stock movement analysis.
-- Validate vendor sales comparisons.
-- Add interactive filters and drill-down functionality.
-- Develop more detailed business recommendations.
-- Improve automated reporting.
-
----
 
 ## 👩‍💻 Author
 
@@ -414,5 +385,3 @@ GitHub: [@Anamikapalll](https://github.com/Anamikapalll)
 ⭐ If you find this project interesting, feel free to explore the repository and share your feedback.
 
 **Thank you for visiting my project!**
-#   V e n d o r - P e r f o r m a n c e - A n a l y s i s  
- 
