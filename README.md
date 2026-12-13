@@ -1,5 +1,12 @@
 # 📊 Vendor Performance Analysis
 
+### An End-to-End Data Analytics Project Using Python, SQL, SQLite & Exploratory Data Analysis
+
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://www.python.org/)
+[![SQL](https://img.shields.io/badge/SQL-SQLite-orange?logo=sqlite)](https://www.sqlite.org/)
+[![Pandas](https://img.shields.io/badge/Library-Pandas-150458?logo=pandas)](https://pandas.pydata.org/)
+[![Matplotlib](https://img.shields.io/badge/Visualization-Matplotlib-blue)](https://matplotlib.org/)
+[![Status](https://img.shields.io/badge/Project-Analysis%20Completed%20%7C%20Dashboard%20In%20Progress-yellow)]()
 
 ---
 
@@ -314,6 +321,25 @@ A detailed project report is included with the analysis, dataset descriptions, E
 
 ---
 
+## 📊 Power BI Dashboard
+
+**Status: In Progress**
+
+The Power BI dashboard will provide an interactive view of vendor and product performance.
+
+Planned dashboard components:
+
+- Total Purchase Value
+- Total Sales Value
+- Gross Profit
+- Profit Margin
+- Top 10 Vendors
+- Top 10 Brands
+- Vendor Purchase Contribution
+- Inventory Performance
+- Profit Margin Analysis
+
+The completed `.pbix` file and dashboard screenshots will be added to this repository after development and validation.
 
 ---
 
@@ -371,6 +397,21 @@ Open the EDA notebook:
 jupyter notebook EDA.ipynb
 ```
 
+*Note: Run the scripts according to their configured input paths and database settings. The exact execution order and required data files should be checked against the source code.*
+
+---
+
+## 🚀 Future Improvements
+
+- Complete an interactive Power BI dashboard.
+- Add additional vendor performance KPIs.
+- Improve inventory and stock movement analysis.
+- Validate vendor sales comparisons.
+- Add interactive filters and drill-down functionality.
+- Develop more detailed business recommendations.
+- Improve automated reporting.
+
+---
 
 ## 👩‍💻 Author
 
