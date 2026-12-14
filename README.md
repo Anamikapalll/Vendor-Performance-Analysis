@@ -6,7 +6,6 @@
 [![SQL](https://img.shields.io/badge/SQL-SQLite-orange?logo=sqlite)](https://www.sqlite.org/)
 [![Pandas](https://img.shields.io/badge/Library-Pandas-150458?logo=pandas)](https://pandas.pydata.org/)
 [![Matplotlib](https://img.shields.io/badge/Visualization-Matplotlib-blue)](https://matplotlib.org/)
-[![Status](https://img.shields.io/badge/Project-Analysis%20Completed%20%7C%20Dashboard%20In%20Progress-yellow)]()
 
 ---
 
@@ -29,10 +28,8 @@ The main objective is to understand vendor contribution, identify top-performing
 7. [Exploratory Data Analysis](#-exploratory-data-analysis)
 8. [Key Business Insights](#-key-business-insights)
 9. [Project Report](#-project-report)
-10. [Power BI Dashboard](#-power-bi-dashboard)
-11. [How to Run the Project](#-how-to-run-the-project)
-12. [Future Improvements](#-future-improvements)
-13. [Author](#-author)
+10. [How to Run the Project](#-how-to-run-the-project)
+11. [Author](#-author)
 
 ---
 
@@ -321,28 +318,6 @@ A detailed project report is included with the analysis, dataset descriptions, E
 
 ---
 
-## 📊 Power BI Dashboard
-
-**Status: In Progress**
-
-The Power BI dashboard will provide an interactive view of vendor and product performance.
-
-Planned dashboard components:
-
-- Total Purchase Value
-- Total Sales Value
-- Gross Profit
-- Profit Margin
-- Top 10 Vendors
-- Top 10 Brands
-- Vendor Purchase Contribution
-- Inventory Performance
-- Profit Margin Analysis
-
-The completed `.pbix` file and dashboard screenshots will be added to this repository after development and validation.
-
----
-
 ## ⚙️ How to Run the Project
 
 ### Step 1: Clone the Repository
@@ -396,20 +371,6 @@ Open the EDA notebook:
 ```bash
 jupyter notebook EDA.ipynb
 ```
-
-*Note: Run the scripts according to their configured input paths and database settings. The exact execution order and required data files should be checked against the source code.*
-
----
-
-## 🚀 Future Improvements
-
-- Complete an interactive Power BI dashboard.
-- Add additional vendor performance KPIs.
-- Improve inventory and stock movement analysis.
-- Validate vendor sales comparisons.
-- Add interactive filters and drill-down functionality.
-- Develop more detailed business recommendations.
-- Improve automated reporting.
 
 ---
 
