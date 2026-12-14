@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env
+.venv/
+
+# Logs
+logs/*.log
+
+# Database
+*.db
+
+# VS Code
+.vscode/
+
+
+data/
